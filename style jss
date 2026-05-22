@@ -1,0 +1,114 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#f4f4f4;
+  color:#333;
+}
+
+header{
+  background:#222;
+  padding:15px 50px;
+  position:sticky;
+  top:0;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  color:white;
+}
+
+nav ul{
+  display:flex;
+  list-style:none;
+}
+
+nav ul li{
+  margin-left:20px;
+}
+
+nav ul li a{
+  text-decoration:none;
+  color:white;
+  transition:0.3s;
+}
+
+nav ul li a:hover{
+  color:#00adb5;
+}
+
+.hero{
+  height:90vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  background:#00adb5;
+  color:white;
+}
+
+.hero span{
+  color:yellow;
+}
+
+.hero button{
+  margin-top:20px;
+  padding:10px 20px;
+  border:none;
+  background:white;
+  color:#00adb5;
+  cursor:pointer;
+  border-radius:5px;
+}
+
+.about,
+.projects,
+.contact{
+  padding:60px 20px;
+  text-align:center;
+}
+
+.project-card{
+  background:white;
+  padding:20px;
+  margin:20px auto;
+  width:300px;
+  border-radius:10px;
+  box-shadow:0 0 10px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.project-card:hover{
+  transform:scale(1.05);
+}
+
+footer{
+  background:#222;
+  color:white;
+  text-align:center;
+  padding:15px;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+@media(max-width:768px){
+  nav{
+    flex-direction:column;
+  }
+
+  nav ul{
+    margin-top:10px;
+  }
+}
